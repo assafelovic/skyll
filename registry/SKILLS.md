@@ -23,6 +23,7 @@ Work with documents, spreadsheets, presentations, and file formats.
 
 Developer tools, testing, automation, and best practices.
 
+- akii-llms-txt | akii-technologies-ltd/akii-seo-ai-search-optimizer | skills/llms-txt | Generate and maintain llms.txt and llms-full.txt for a website
 - artifacts-builder | anthropics/skills | skills/web-artifacts-builder | Build multi-component HTML artifacts with React, Tailwind, and shadcn/ui
 - aws-skills | zxkane/aws-skills | | AWS development with CDK best practices and serverless architecture
 - changelog-generator | ComposioHQ/awesome-claude-skills | changelog-generator | Generate user-facing changelogs from git commits automatically
