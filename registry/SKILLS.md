@@ -62,6 +62,7 @@ Data analysis, research automation, and investigation tools.
 - deep-research | sanjay3290/ai-skills | skills/deep-research | Execute multi-step autonomous research with Gemini Deep Research
 - postgres | sanjay3290/ai-skills | skills/postgres | Execute safe read-only SQL queries against PostgreSQL databases
 - root-cause-tracing | obra/superpowers | skills/root-cause-tracing | Trace errors back through execution to find the original cause
+- medical-qa-research | healthvietnam/healthvietnam.com | skills/medical-qa-research | Evidence-based multilingual medical Q&A and WHO-APAC clinical tools
 
 ## 🏢 Business & Marketing
 
