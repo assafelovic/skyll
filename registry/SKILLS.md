@@ -49,6 +49,7 @@ Developer tools, testing, automation, and best practices.
 - git-worktrees | obra/superpowers | skills/using-git-worktrees | Create isolated git worktrees with smart directory selection
 - connect-apps | ComposioHQ/awesome-claude-skills | connect | Connect Claude to 500+ apps like Gmail, Slack, GitHub, Notion
 - webapp-testing | anthropics/skills | skills/webapp-testing | Test web applications with Playwright for frontend verification
+- build-rattle | Devanshupardeshi/understanding-rattle | skills/build-rattle | Help AI agents build full Rattle applications with 11 chapters
 
 ## 🔬 Research & Analysis
 
